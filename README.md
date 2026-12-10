@@ -12,6 +12,7 @@ milled cutouts for the controls, back-lit LED windows, and silkscreen marks for 
 | Plate outlines | `Plate_125B_60x115`, `Plate_1590BB_Portrait_83x109`, `Plate_1590BB_Landscape_109x83`, `Plate_1590XX_138x114`, `Plate_1590DD_178x110`, `Plate_1590B_54x106.5`, `Plate_1590A_33x87` | Edge.Cuts outline with 2 mm corners. The origin is the enclosure center, and the enclosure body is drawn on Dwgs.User for reference. |
 | Cutouts | `Hole_Pot_7.0mm`, `Hole_Toggle_6.0mm`, `Hole_Footswitch_12.0mm`, `Hole_Rotary_9.6mm`, `Pilot_Hole_1.0mm` | A milled Edge.Cuts circle with a 1.0 mm pilot drill at its center, so the fab always gets a drill file. A Dwgs.User circle shows roughly where the nut and washer land. |
 | LED windows | `LED_Window_3mm`, `LED_Window_5mm` | Solder mask open on the front and back with a copper keep-out, so the bare FR4 passes the light. Nothing is drilled. |
+| Knob rings | `Knob_Ring_18.4mm`, `Knob_Ring_16mm` | Front-silk scale ring with 300 degrees of travel and a tick bar every 75 degrees. Place it on the same center as the pot cutout. The 18.4 mm ring is the standard one; the 16 mm ring is for tighter layouts. |
 | Silkscreen | `Arrow_Input_*`, `Arrow_Output_*`, `Arrow_Triangle_*`, `DC_CenterNegative_*` | Jack arrows and the Boss-style center-negative polarity mark, each in `Small` and `Large`. |
 
 Notes:

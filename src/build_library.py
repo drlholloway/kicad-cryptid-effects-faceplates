@@ -3,10 +3,11 @@ faceplate PCBs. Run with KiCad's bundled python:
 
   /Applications/KiCad/KiCad.app/Contents/Frameworks/Python.framework/Versions/Current/bin/python3 build_library.py
 
-It OVERWRITES every footprint it knows about; footprints added by hand under other names are left alone.
+It OVERWRITES every footprint it knows about (files that would not change are left byte-identical; changed ones are
+marked * in the output); footprints added by hand under other names are left alone.
 Every footprint's origin is its own center, so a control drops straight onto the main board's coordinates
 (mirror X about the enclosure center line first when the main board's controls are on B.Cu)."""
-import os, math, pcbnew
+import os, re, math, pcbnew
 from pcbnew import VECTOR2I, FromMM as MM
 
 LIB = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "CryptidEffects_Faceplates.pretty"))
@@ -31,6 +32,10 @@ HOLES = {
     "Hole_Rotary_9.6mm":      (9.6, 14.5, "Rotary switch cutout, 9.6 mm (3/8 in bushing)"),
 }
 LEDS = {"LED_Window_3mm": 3.0, "LED_Window_5mm": 5.0}
+# knob scale rings, front silk: name: (inner r, outer r). 300 degree travel, a tick bar every 75 degrees with three
+# open cells between bars and one long cell across the dead zone at the bottom.
+RINGS = {"Knob_Ring_18.4mm": (7.4, 9.2), "Knob_Ring_16mm": (6.7, 8.0)}
+RING_RIM, RING_BAR, RING_SEP = 0.25, 12.0, 4.0
 KEEPOUT_MARGIN = 0.2   # copper kept this far outside the window so no copper edge shows in the opening
 
 def new_fp(name, descr, tags):
@@ -68,7 +73,14 @@ def rounded_rect(fp, w, h, r, layer, width):
         if sx * sy > 0: a, b = b, a
         arc(fp, a, (sx * (x - k), sy * (y - k)), b, layer, width)
 def save(fp):
-    IO.FootprintSave(LIB, fp); print("  ", fp.GetFPID().GetLibItemName().wx_str())
+    # KiCad writes fresh uuids on every save; keep the file on disk when nothing else changed, so rebuilds stay quiet in git
+    name = fp.GetFPID().GetLibItemName().wx_str(); path = os.path.join(LIB, name + ".kicad_mod")
+    strip = lambda t: re.sub(r'\(uuid "[^"]*"\)', "", t)
+    old = open(path).read() if os.path.exists(path) else None
+    IO.FootprintSave(LIB, fp)
+    if old is not None and strip(old) == strip(open(path).read()):
+        open(path, "w").write(old); print("   ", name)
+    else: print("  *", name)
 
 IO = pcbnew.PCB_IO_KICAD_SEXPR()
 
@@ -101,6 +113,33 @@ def led_windows():
         for i in range(n): o.Append(MM(rk * math.cos(2 * math.pi * i / n)), MM(rk * math.sin(2 * math.pi * i / n)))
         fp.Add(z); cross(fp, 0.6); save(fp)
 
+def ring_polys(r_in, r_out):
+    def circ(r, n=180):
+        c = pcbnew.SHAPE_LINE_CHAIN()
+        for i in range(n): t = 2 * math.pi * i / n; c.Append(MM(r * math.sin(t)), MM(-r * math.cos(t)))
+        c.SetClosed(True); return c
+    def sector(a0, a1, r0, r1):
+        c = pcbnew.SHAPE_LINE_CHAIN(); n = max(2, int((a1 - a0) / 1.5))
+        for i in range(n + 1): t = math.radians(a0 + (a1 - a0) * i / n); c.Append(MM(r1 * math.sin(t)), MM(-r1 * math.cos(t)))
+        for i in range(n, -1, -1): t = math.radians(a0 + (a1 - a0) * i / n); c.Append(MM(r0 * math.sin(t)), MM(-r0 * math.cos(t)))
+        c.SetClosed(True); return c
+    band = pcbnew.SHAPE_POLY_SET(); band.AddOutline(circ(r_out)); band.AddHole(circ(r_in))
+    cells = pcbnew.SHAPE_POLY_SET(); cw = (75 - RING_BAR - 2 * RING_SEP) / 3
+    for g in (-150, -75, 0, 75):
+        for i in range(3):
+            a0 = g + RING_BAR / 2 + i * (cw + RING_SEP); cells.AddOutline(sector(a0, a0 + cw, r_in + RING_RIM, r_out - RING_RIM))
+    cells.AddOutline(sector(150 + RING_BAR / 2, 210 - RING_BAR / 2, r_in + RING_RIM, r_out - RING_RIM))
+    band.BooleanSubtract(cells); band.Fracture()
+    return [[(pcbnew.ToMM(o.CPoint(j).x), pcbnew.ToMM(o.CPoint(j).y)) for j in range(o.PointCount())]
+            for o in (band.Outline(k) for k in range(band.OutlineCount()))]
+
+def rings():
+    for name, (r_in, r_out) in RINGS.items():
+        fp = new_fp(name, f"Knob scale ring, front silk, {2 * r_in:g}-{2 * r_out:g} mm dia, 300 degree travel. "
+                          f"Place on the same center as the pot cutout.", "faceplate silk knob pot scale ring")
+        for pts in ring_polys(r_in, r_out): poly(fp, pts, pcbnew.F_SilkS)
+        save(fp)
+
 def silk():
     S = pcbnew.F_SilkS
     for size, k in (("Small", 1.0), ("Large", 1.5)):
@@ -125,4 +164,4 @@ def silk():
 
 if __name__ == "__main__":
     os.makedirs(LIB, exist_ok=True)
-    plates(); holes(); led_windows(); silk()
+    plates(); holes(); led_windows(); rings(); silk()
