@@ -1,0 +1,84 @@
+(footprint "Hole_Toggle_6.0mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Mini toggle cutout, 6.0 mm: milled Edge.Cuts circle with a 1 mm pilot drill at its center. Dwgs.User circle = roughly the 9.5 mm nut and washer.")
+	(tags "faceplate hole cutout")
+	(property "Reference" "FP**"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "31ca2072-a0a5-4987-a7dc-73cf9ebf806b")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "Hole_Toggle_6.0mm"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "aae6230a-7f3a-432c-9f34-92bb3fb13683")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b8a038c3-7bcc-47d6-8e4d-04d48e8ac7b8")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "419317d6-dcaf-4d1e-a6b7-2af760a6f035")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr board_only exclude_from_pos_files exclude_from_bom)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_circle
+		(center 0 0)
+		(end 4.75 0)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "Dwgs.User")
+		(uuid "ee803ad2-991a-4d55-a61b-cba2cc6e8f1e")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 3 0)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "dba21220-6451-40d4-98fc-38923ad84308")
+	)
+	(pad "" np_thru_hole circle
+		(at 0 0)
+		(size 1 1)
+		(drill 1)
+		(layers "*.Cu")
+		(uuid "1f3bc842-3985-42de-abf3-d0bb78fe303d")
+	)
+	(embedded_fonts no)
+)

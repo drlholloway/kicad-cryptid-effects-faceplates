@@ -1,0 +1,170 @@
+(footprint "Plate_125B_60x115"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "125B faceplate outline, 60 x 115 mm, corner radius 2 mm (house size). Origin = enclosure center. Dwgs.User shows the 65.5 x 121.2 mm enclosure body.")
+	(tags "faceplate plate outline 125B")
+	(property "Reference" "FP**"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "19cec6ce-afd3-4367-9204-7883055854ba")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "Plate_125B_60x115"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7f82886a-0c60-4c15-9240-d1c862c6ca6a")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6dc9130c-df2e-488e-acab-bc80e063d122")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0a753ea0-11c8-4b64-8ed8-04187d7aec28")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr board_only exclude_from_pos_files exclude_from_bom)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -3 0)
+		(end 3 0)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "27ec2c74-da64-4fa1-9702-bf9b627a8af3")
+	)
+	(fp_line
+		(start 0 -3)
+		(end 0 3)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "ced79a10-070f-4e28-9107-0eddd85ea305")
+	)
+	(fp_rect
+		(start -32.75 -60.6)
+		(end 32.75 60.6)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "Dwgs.User")
+		(uuid "03f35f75-0cd1-4a74-b7cd-845acd4a4197")
+	)
+	(fp_line
+		(start -30 55.5)
+		(end -30 -55.5)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "d86c649e-eec6-417a-8172-2ae0b65ba8af")
+	)
+	(fp_line
+		(start -28 -57.5)
+		(end 28 -57.5)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "17600a49-9242-4922-9845-8dd3a1c9271a")
+	)
+	(fp_line
+		(start 28 57.5)
+		(end -28 57.5)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "2cb35d77-4d50-4cc1-b260-9df6d61544d0")
+	)
+	(fp_line
+		(start 30 -55.5)
+		(end 30 55.5)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "8ccb8e5b-0482-46e6-a51e-4600ed3d5e78")
+	)
+	(fp_arc
+		(start -30 -55.5)
+		(mid -29.414213 -56.914213)
+		(end -28 -57.5)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "1d2a3785-8533-4d10-90bd-60bed83f03f7")
+	)
+	(fp_arc
+		(start -28 57.5)
+		(mid -29.414213 56.914213)
+		(end -30 55.5)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "5e7a499b-ef25-403e-a583-12e2d7e0ea31")
+	)
+	(fp_arc
+		(start 28 -57.5)
+		(mid 29.414213 -56.914213)
+		(end 30 -55.5)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "81afce21-3385-429f-b4b4-035f4952036b")
+	)
+	(fp_arc
+		(start 30 55.5)
+		(mid 29.414213 56.914213)
+		(end 28 57.5)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "7acb6521-a88c-4546-940f-cf62056168a5")
+	)
+	(embedded_fonts no)
+)

@@ -1,0 +1,62 @@
+(footprint "Pilot_Hole_1.0mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "1.0 mm pilot drill for the center of a hand-drawn Edge.Cuts cutout, so the drill file is never empty.")
+	(tags "faceplate pilot hole")
+	(property "Reference" "FP**"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "46825d8a-e37e-4c1a-bc35-28e5c213264e")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "Pilot_Hole_1.0mm"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d7ba0803-6748-47b2-9a86-7d4bd12239a2")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1a590560-bfc4-42e4-9ea6-e9e8aa30914a")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4e11830e-44fb-4acd-a328-9eca6896bae1")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr board_only exclude_from_pos_files exclude_from_bom)
+	(duplicate_pad_numbers_are_jumpers no)
+	(pad "" np_thru_hole circle
+		(at 0 0)
+		(size 1 1)
+		(drill 1)
+		(layers "*.Cu")
+		(uuid "96a966fc-3efd-444b-aebc-9391bc9ac384")
+	)
+	(embedded_fonts no)
+)

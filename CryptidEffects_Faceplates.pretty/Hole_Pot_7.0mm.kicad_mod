@@ -1,0 +1,84 @@
+(footprint "Hole_Pot_7.0mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Pot cutout, 7.0 mm (16 mm and 9 mm pots with a 7 mm bushing): milled Edge.Cuts circle with a 1 mm pilot drill at its center. Dwgs.User circle = roughly the 12 mm nut and washer.")
+	(tags "faceplate hole cutout")
+	(property "Reference" "FP**"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4e3959e2-c3b6-47be-9254-dbae11ff3a26")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "Hole_Pot_7.0mm"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9275f16c-ca89-4fd1-937d-d894c90f2d6a")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d3b5a837-5e85-4fce-b841-b5035c78cc6b")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9f1871cd-b75b-4de4-bf3d-791314d49541")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr board_only exclude_from_pos_files exclude_from_bom)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_circle
+		(center 0 0)
+		(end 6 0)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "Dwgs.User")
+		(uuid "61516cfb-9f29-4450-a273-ff5367f8edf2")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 3.5 0)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "59dcb1c1-4547-4073-9fd8-ef996883516f")
+	)
+	(pad "" np_thru_hole circle
+		(at 0 0)
+		(size 1 1)
+		(drill 1)
+		(layers "*.Cu")
+		(uuid "42f4f591-5dcc-44ed-94a9-efcd6ac0b4c2")
+	)
+	(embedded_fonts no)
+)

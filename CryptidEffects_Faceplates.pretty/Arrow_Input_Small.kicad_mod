@@ -1,0 +1,67 @@
+(footprint "Arrow_Input_Small"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Input arrow, front silk, 2 x 3 mm. Points down: into the pedal from a top-mounted jack. Rotate for a side jack.")
+	(tags "faceplate silk arrow input")
+	(property "Reference" "FP**"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7f5dae2c-a362-4e84-92ee-525574109d90")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "Arrow_Input_Small"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9df8894a-5672-45fa-a86f-2af43d03d178")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d32b25ce-ee59-4b91-bf9b-aa49b5ec5f03")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7efbda67-3a44-463e-8819-b7a220605ddb")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr board_only exclude_from_pos_files exclude_from_bom)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_poly
+		(pts
+			(xy 0 1.5) (xy -1 0.2) (xy -0.4 0.2) (xy -0.4 -1.5) (xy 0.4 -1.5) (xy 0.4 0.2) (xy 1 0.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "3002e120-c7d4-43d9-a2b7-0e7de2893797")
+	)
+	(embedded_fonts no)
+)

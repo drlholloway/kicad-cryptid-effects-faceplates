@@ -1,0 +1,170 @@
+(footprint "Plate_1590A_33x87"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "1590A faceplate outline, 33 x 87 mm, corner radius 2 mm (UNPROVEN size: Tayda face artboard less 1 mm a side; check on an enclosure before ordering). Origin = enclosure center. Dwgs.User shows the 38.5 x 92.6 mm enclosure body.")
+	(tags "faceplate plate outline 1590A")
+	(property "Reference" "FP**"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e3a15b8c-ebaf-455f-b97d-1e4b2d3c49d1")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "Plate_1590A_33x87"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "bc9e5050-39d7-42a7-ad20-da285fea1f75")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "bd0a557b-9d80-4340-a070-6096933b0625")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "83407012-17b3-4718-9cf3-f4b25dbfb612")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr board_only exclude_from_pos_files exclude_from_bom)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -3 0)
+		(end 3 0)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "30f7d861-078a-4f10-b083-fc2817be3e0e")
+	)
+	(fp_line
+		(start 0 -3)
+		(end 0 3)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "b4f9dde9-d16a-440f-b280-3669c2b690eb")
+	)
+	(fp_rect
+		(start -19.25 -46.3)
+		(end 19.25 46.3)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "Dwgs.User")
+		(uuid "1605a226-c4b5-4e42-9d5b-98eaad13eb55")
+	)
+	(fp_line
+		(start -16.5 41.5)
+		(end -16.5 -41.5)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "77426996-21ff-411d-b29d-ab8442211604")
+	)
+	(fp_line
+		(start -14.5 -43.5)
+		(end 14.5 -43.5)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "2abf8e79-dedc-4ed1-80a1-61ec891c4357")
+	)
+	(fp_line
+		(start 14.5 43.5)
+		(end -14.5 43.5)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "4d9b6063-a403-4298-818e-d568622e0c33")
+	)
+	(fp_line
+		(start 16.5 -41.5)
+		(end 16.5 41.5)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "0368e24d-d73e-44df-8f27-cbd56418261b")
+	)
+	(fp_arc
+		(start -16.5 -41.5)
+		(mid -15.914213 -42.914213)
+		(end -14.5 -43.5)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "f3cb3274-5be5-4598-ab83-9893aa2aedad")
+	)
+	(fp_arc
+		(start -14.5 43.5)
+		(mid -15.914213 42.914213)
+		(end -16.5 41.5)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "debaa02c-62e8-4ab0-b6ec-6fcd15ba1478")
+	)
+	(fp_arc
+		(start 14.5 -43.5)
+		(mid 15.914213 -42.914213)
+		(end 16.5 -41.5)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "b22574b2-6b81-420b-b125-a02e0d43e1dc")
+	)
+	(fp_arc
+		(start 16.5 41.5)
+		(mid 15.914213 42.914213)
+		(end 14.5 43.5)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "0678861f-15a4-432b-97bd-ce371eaf9994")
+	)
+	(embedded_fonts no)
+)

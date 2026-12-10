@@ -1,0 +1,84 @@
+(footprint "Hole_Rotary_9.6mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Rotary switch cutout, 9.6 mm (3/8 in bushing): milled Edge.Cuts circle with a 1 mm pilot drill at its center. Dwgs.User circle = roughly the 14.5 mm nut and washer.")
+	(tags "faceplate hole cutout")
+	(property "Reference" "FP**"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5d520045-384b-41e9-934a-0fb8ae50f330")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "Hole_Rotary_9.6mm"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "98d552e5-8f47-40f3-a8ab-69e517207b3b")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9f5e2aff-dd11-4e93-a6ee-6a186c3c206d")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "88667881-cba5-4dd6-9c1f-ea7341d4d133")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr board_only exclude_from_pos_files exclude_from_bom)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_circle
+		(center 0 0)
+		(end 7.25 0)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "Dwgs.User")
+		(uuid "70cc23a5-fdea-48f6-8ad1-e917117d0cd9")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 4.8 0)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "602dffa8-a4dc-4f7b-bad9-57240d837579")
+	)
+	(pad "" np_thru_hole circle
+		(at 0 0)
+		(size 1 1)
+		(drill 1)
+		(layers "*.Cu")
+		(uuid "ed4c96f2-6971-4f2e-a2ca-05e8e36672d7")
+	)
+	(embedded_fonts no)
+)
